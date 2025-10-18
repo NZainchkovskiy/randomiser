@@ -40,7 +40,7 @@ export function SpinningWheel({
   return (
     <div className="relative w-full">
       <div
-        className="relative overflow-hidden rounded-2xl border border-border bg-card shadow-lg"
+        className="relative overflow-hidden bg-card/95"
         style={{ height: `${containerHeight}px` }}
       >
         <ul
@@ -75,7 +75,7 @@ export function SpinningWheel({
           })}
         </ul>
 
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/80 via-transparent to-background/80" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/75 via-transparent to-background/85" />
         <div
           className="pointer-events-none absolute inset-x-3 top-1/2 z-10 -translate-y-1/2 rounded-xl border border-border/70"
           style={{ height: `${itemHeight}px` }}

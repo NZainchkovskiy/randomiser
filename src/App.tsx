@@ -31,10 +31,13 @@ const WHEEL_VISIBLE_COUNT = 9;
 const WHEEL_ITEM_HEIGHT = 56;
 
 const DEFAULT_ITEMS: Item[] = [
-  { id: "item-1", label: "Pizza night", enabled: true },
-  { id: "item-2", label: "Sushi bar", enabled: true },
-  { id: "item-3", label: "Board games", enabled: true },
-  { id: "item-4", label: "Movie marathon", enabled: false },
+  { id: "item-1", label: "Саша", enabled: true },
+  { id: "item-2", label: "Никита", enabled: true },
+  { id: "item-3", label: "Кирилл", enabled: true },
+  { id: "item-4", label: "Дима", enabled: true },
+  { id: "item-5", label: "Арсений", enabled: true },
+  { id: "item-6", label: "Иван Шумилин", enabled: true },
+  { id: "item-7", label: "Иван Можейко", enabled: true },
 ];
 
 type WheelData = {
@@ -455,7 +458,7 @@ function App() {
             </div>
           </section>
 
-          <section className="flex flex-col items-center gap-6 rounded-3xl border border-border/60 bg-card/80 p-6 shadow-xl backdrop-blur-sm">
+          <section className="flex flex-col items-center gap-6 rounded-3xl border border-border/60 bg-card/80 py-6 shadow-xl backdrop-blur-sm">
             {wheelItemsLength ? (
               <SpinningWheel
                 items={wheelItems}
