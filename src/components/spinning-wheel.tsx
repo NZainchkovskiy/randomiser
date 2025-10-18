@@ -50,9 +50,7 @@ export function SpinningWheel({
             transition,
           }}
         >
-          {items.map((item, index) => {
-            const isActive = index === activeIndex;
-
+          {items.map((item) => {
             return (
               <li
                 key={item.key}
